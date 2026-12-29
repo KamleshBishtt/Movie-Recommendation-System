@@ -95,3 +95,10 @@ Enter **Iron Man** to receive recommendations such as:
 Aspiring Data Analyst | Python | SQL | Power BI | Machine Learning
 
 GitHub: [KamleshBisht](https://github.com/KamleshBisht)
+
+## 🚀 Live Demo
+
+Try the Movie Recommendation System here:
+
+[Click here to open the Movie Recommendation App](https://movie-recommendation-system-csnhqstigayrjbp4nf8rez.streamlit.app)
+
